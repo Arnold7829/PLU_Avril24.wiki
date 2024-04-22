@@ -11,11 +11,11 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 	+ en orange selon le code usuel
 - Liste des transformations effectuées dans tous les documents
 	+ qui sera  à intégrer à la fin de ce rapport de ce document
-        - un fichier spécifique par document sera fait d'ici fin de semaine, en particulier
-		* pour le PADD
-		* pour le document OAP
-		* pour le document Justifications
-		* pour le document Règlement écrit
+        - un fichier spécifique décrivant par document les modifications déjà effectuées et validées par Christian Speissmann et par l'équipe municipale sera fait d'ici fin de semaine, en particulier
+		* les modifications retenues pour le document PADD
+		* les modifications retenues pour le document OAP
+		* les modifications retenues pour le document Justifications
+		* les modifications retenues pour le document Règlement écrit
 
 ###### 1b. [Évaluation environnementale - Version encore non modifiée depuis l'arrêt du PLU](https://www.dropbox.com/scl/fi/o8f10be5bgf0ytu5yr3eu/1b.Evaluation_environnementale_after_enquete.pdf?rlkey=rkxibkxg9sm1z86npgw15hoc3&dl=1)
 
