@@ -1,15 +1,23 @@
-Tous les fichiers ci-après sont sur un [Espace Dropbox dédié](https://www.dropbox.com/scl/fo/azqya08kdljgvc2mfm6mo/AMSt6e-JYv4Am5VTIKWGTiI?rlkey=qg1mgawzi7oy8r5zg9pqrcf2y&dl=1)
+Tous les fichiers arrêtés du PLU, ainsi que le rapport du commissaire Enquêteur sont téléchargeables sur le site web de la Mairie de Clairefontaine-en-Yvelines dans une [page dédiée ouverte au public](https://www.clairefontaine-en-yvelines.fr/r%C3%A9visionduplu), et on y trouve par ailleurs le [rapport du Commissaire  Enquêteur](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_21b0276fd17645b5a0ee2abd40676a95.pdf)
+
+
+La plupart des fichiers ont été repris suite à l'enquête publique pour intégrer les quelques réserves et nombreuses recommandations des personnes publiques associées. Ces fichiers sont téléchargeables en une fois sur un [Espace Dropbox dédié](https://www.dropbox.com/scl/fo/azqya08kdljgvc2mfm6mo/AMSt6e-JYv4Am5VTIKWGTiI?rlkey=qg1mgawzi7oy8r5zg9pqrcf2y&dl=1) et le détail des modifications, avec le lien du fichier en cours de modification (s'il y a) est précisé ci-après.
 
  
-###### 1a. [Rapport de présentation](https://www.dropbox.com/scl/fi/kcx3delfcvf0r41koykpf/1a.Rapport_de_presentation_after_enquete.docx?rlkey=pdshk299asa9ycka6hg7xmkh0&dl=1)
+###### 1a. [Rapport de présentation Version Word modifiable](https://www.dropbox.com/scl/fi/kcx3delfcvf0r41koykpf/1a.Rapport_de_presentation_after_enquete.docx?rlkey=pdshk299asa9ycka6hg7xmkh0&dl=1)
 
 - Remarques des PPA à intégrer 
 	+ (propositions seront faites d'ici fin de semaine)
-- Liste des transformations effectuées dans tous les documents à intégrer
-	+ à la fin de ce document
-        - un fichier spécifique par document sera fait d'ici fin de semaine
+	+ en orange selon le code usuel
+- Liste des transformations effectuées dans tous les documents
+	+ qui sera  à intégrer à la fin de ce rapport de ce document
+        - un fichier spécifique par document sera fait d'ici fin de semaine, en particulier
+		* pour le PADD
+		* pour le document OAP
+		* pour le document Justifications
+		* pour le document Règlement écrit
 
-###### 1b. [Évaluation environnementale](https://www.dropbox.com/scl/fi/o8f10be5bgf0ytu5yr3eu/1b.Evaluation_environnementale_after_enquete.pdf?rlkey=rkxibkxg9sm1z86npgw15hoc3&dl=1)
+###### 1b. [Évaluation environnementale - Version encore non modifiée depuis l'arrêt du PLU](https://www.dropbox.com/scl/fi/o8f10be5bgf0ytu5yr3eu/1b.Evaluation_environnementale_after_enquete.pdf?rlkey=rkxibkxg9sm1z86npgw15hoc3&dl=1)
 
 - Remarques sur le résumé jugé trop technique par la MRAE
 	+ ON a fait un document résumé assez différent pour l'enquête publique
@@ -22,11 +30,12 @@ Tous les fichiers ci-après sont sur un [Espace Dropbox dédié](https://www.dro
 	+ a été fait assez précisement 
         + est sur le site Web de la Mairie, ainsi que tous les documents qui ont été présentés au public
 	
-###### 2. PADD (Version de l'arrêt du PLU)(https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_d25ac3254945405489e1a3ce1ac4cdeb.pdf)
+###### 2. [PADD Version de l'arrêt du PLU](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_d25ac3254945405489e1a3ce1ac4cdeb.pdf)
 
 - Toutes les propositions de modifications/mise à jour ont été intégrées
 	- dans le [PDF joint](https://www.dropbox.com/scl/fi/dzjyf8i3gf7pxz3mbqrpm/PADD_inside_2024_02.pdf?rlkey=9cv0nv1adwnutdykck9y47ofh&dl=1)
-	- mais n'a pas encore été mis en forme dans un fichier indesign propre 
+	+ ces propositions ont été relues avec CS et avec Messieurs TROGER BARDIN et CHASSAGNON
+	- mais la mise en forme dans un fichier indesign propre reste à faire
 	
 - Carte de synthèse à modifier à la marge
 	+ d'après les demandes du PNR
@@ -39,13 +48,14 @@ Tous les fichiers ci-après sont sur un [Espace Dropbox dédié](https://www.dro
 - carte àmodifier àla marge
 	+ demande de modification jointe
 	
-###### 4. [JUSTIFICATIONS](https://www.dropbox.com/scl/fi/38qfvv1wxlc094kv7fi94/4.Justifications_after_enquete.pdf?rlkey=zhg5fbfa2z3egp6jtjqy7qzmw&dl=1)
+###### 4. [JUSTIFICATIONS - document modifié](https://www.dropbox.com/scl/fi/38qfvv1wxlc094kv7fi94/4.Justifications_after_enquete.pdf?rlkey=zhg5fbfa2z3egp6jtjqy7qzmw&dl=1)
 
 - modifs réalisées 
 	+ (en bleu)
 	+ Beaucoup a été réécrit suivant la remarque du commissaire enquêteur qui avait remarqué que ce document avait été écrit comme pour un nouveau PLU, aussi on a rajouté les comparaisons avec le PLU en révision
+	+ ont été relues avec CS et avec Messieurs TROGER BARDIN et CHASSAGNON
 	
-###### 5. [Règlement écrit](https://www.dropbox.com/scl/fi/jb28eglgz1pc7sv65jlz6/5.Plu_reglement_ecrit_after_enquete.pdf?rlkey=ivx323me5l2liqym2mdmmvxa9&dl=1)
+###### 5. [Règlement écrit - document en cours de modification](https://www.dropbox.com/scl/fi/jb28eglgz1pc7sv65jlz6/5.Plu_reglement_ecrit_after_enquete.pdf?rlkey=ivx323me5l2liqym2mdmmvxa9&dl=1)
 
 - modifs réalisées [Liste des modifications](https://www.dropbox.com/scl/fi/twwu92gsgufbflqaqesj1/5.ListeModifications_in_Plu_reglement_ecrit_after_enquete.pdf?rlkey=pb8rrri2oshs67rbehbnncu1y&dl=1)
 	+ Texte en bleu repérant les modifications depuis l'arrêt du PLU
@@ -57,7 +67,7 @@ Tous les fichiers ci-après sont sur un [Espace Dropbox dédié](https://www.dro
 	+ sur la distance par rapport aux limites séparatives
 	+ sur un paragraphe sur les EP
 	
-###### 6. [Règlement graphique Version arrêtée](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_7eaa5696f0eb4b399db55b395f99e784.pdf)
+###### 6. [Règlement graphique Version de l'arrêt du PLU](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_7eaa5696f0eb4b399db55b395f99e784.pdf)
 
 - La [carte de la lisière de forêt](https://www.dropbox.com/scl/fi/651hl1bqt1q72qohzdfuc/231120-Lisi-res-bois-es-v4.pdf?rlkey=8v7f0p8v2xi0vz2pbi806w4fe&dl=1) a été modifiée le 20 novembre 2023
 	+ travail validé
