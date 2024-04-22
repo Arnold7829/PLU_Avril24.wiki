@@ -57,14 +57,16 @@ Tous les fichiers ci-après sont sur un [Espace Dropbox dédié](https://www.dro
 	+ sur la distance par rapport aux limites séparatives
 	+ sur un paragraphe sur les EP
 	
-###### 6. Règlement graphique
+###### 6. [Règlement graphique Version arrêtée](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_7eaa5696f0eb4b399db55b395f99e784.pdf)
 
-- La carte de la lisière de forêt a été modifiée
+- La [carte de la lisière de forêt](https://www.dropbox.com/scl/fi/651hl1bqt1q72qohzdfuc/231120-Lisi-res-bois-es-v4.pdf?rlkey=8v7f0p8v2xi0vz2pbi806w4fe&dl=1) a été modifiée le 20 novembre 2023
 	+ travail validé
+	+ pour information [fichier précisant la demande en date du 18 novembre 2023](https://www.dropbox.com/scl/fi/svbkhq83b0bd9ts2bxenj/Modifications_carte_lisiere_au18novembre2023.pdf?rlkey=lc6garq9nkqcx1uekjusbtj85&dl=1)
 - Le règlement graphique
 	+ modifier la lisière de la forêt en prenant la lisière définie dans la carte précédente
 	+ rajouter une trame pour les zones humides avérées (carte la plus récente de la DRIEAT)
-	+ Passer la parcelle A580 actuelleemnt en zone U en zone N
+	+ Passer la parcelle A580 actuellement en zone U en zone N
+		* selon la réserve de l'état
 	+ Reprendre le fonds de cadastre
 		* vérifier le dessin des trois parcelles A1999 1200 et A201
 		* Vérifier que toutes les mares sont bien représentées, 
@@ -76,14 +78,14 @@ Un point doit être fait sur les annexes. Un contrat a été conduit avec un pre
 
 Pour l'arrêt du PLU, les annexes étaient les suivantes :
 
-- l'annexe 7.1 Plan et liste des servitudes d'utilité publique
+- [l'annexe 7.1](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_fa5bc43eed014f3286b74f0418cf9bee.pdf) Plan et liste des servitudes d'utilité publique
 	+ Il manquait en particulier  la carte du site inscrit de la
 Vallée de la Rabette mais il n'est pas fait mention du siteclassé par décret du 05/05/1988 « Château de
 St-Rémy des Landes et les sources de la Rabette
 
-- l'annexe 7.2 7.2 Lisières EBC FP
-- les annexes sanitaires 7.3
-- Les éléments d'information
+- [l'annexe 7.2](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_aa8e9d51cf3a41d794c8f402f23f6df8.pdf) Lisières EBC FP
+- [les annexes sanitaires 7.3](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_6e6bdbe936a041bcaca9e8d91e06b634.pdf)
+- [l'annexe 7.4](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_2d745d074c9d445f9594b597f26eb98e.pdf) Les éléments d'information
 	+ Il faudra rajouter les deux cartes des zones humides, celle de la DRIEAT et celle du SDAGE ORGE-YVETTE 
 
 
