@@ -47,6 +47,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 	+ (en bleu)
 - carte àmodifier àla marge
 	+ demande de modification jointe
+- le fichier modifié sera transmis dans la journée
 	
 ###### 4. [JUSTIFICATIONS - document modifié](https://www.dropbox.com/scl/fi/38qfvv1wxlc094kv7fi94/4.Justifications_after_enquete.pdf?rlkey=zhg5fbfa2z3egp6jtjqy7qzmw&dl=1)
 
