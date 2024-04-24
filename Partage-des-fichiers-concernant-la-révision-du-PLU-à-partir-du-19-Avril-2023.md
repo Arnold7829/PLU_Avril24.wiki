@@ -74,7 +74,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 	+ travail validé
 	+ pour information [fichier précisant la demande en date du 18 novembre 2023](https://www.dropbox.com/scl/fi/svbkhq83b0bd9ts2bxenj/Modifications_carte_lisiere_au18novembre2023.pdf?rlkey=lc6garq9nkqcx1uekjusbtj85&dl=1)
 - Le règlement graphique
-	+ modifier la lisière de la forêt en prenant la lisière définie dans la carte précédente
+	+ modifier la lisière de la forêt en prenant la lisière des forêts V4 définie dans le paragraphe précédent
 	+ rajouter une trame pour les zones humides avérées (carte la plus récente de la DRIEAT)
 	+ Passer la parcelle A580 actuellement en zone U en zone N
 		* selon la réserve de l'état
