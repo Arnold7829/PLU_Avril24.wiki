@@ -34,7 +34,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 
 - Toutes les propositions de modifications/mise à jour ont été intégrées
 	- dans le [PDF joint](https://www.dropbox.com/scl/fi/dzjyf8i3gf7pxz3mbqrpm/PADD_inside_2024_02.pdf?rlkey=9cv0nv1adwnutdykck9y47ofh&dl=1)
-	+ ces propositions ont été relues avec CS et avec Messieurs TROGER BARDIN et CHASSAGNON
+	+ ces propositions ont été relues avec Christian Speissmann et avec Messieurs TROGER BARDIN et CHASSAGNON
 	- mais la mise en forme dans un fichier indesign propre reste à faire
 	
 - Carte de synthèse à modifier à la marge
@@ -54,14 +54,14 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 - modifs réalisées 
 	+ (en bleu)
 	+ Beaucoup a été réécrit suivant la remarque du commissaire enquêteur qui avait remarqué que ce document avait été écrit comme pour un nouveau PLU, aussi on a rajouté les comparaisons avec le PLU en révision
-	+ ont été relues avec CS et avec Messieurs TROGER BARDIN et CHASSAGNON
+	+ ont été relues avec Christian Speissmann et avec Messieurs TROGER BARDIN et CHASSAGNON
 	
 ###### 5. [Règlement écrit - document en cours de modification](https://www.dropbox.com/scl/fi/jb28eglgz1pc7sv65jlz6/5.Plu_reglement_ecrit_after_enquete.pdf?rlkey=ivx323me5l2liqym2mdmmvxa9&dl=1)
 
 - modifs réalisées [Liste des modifications](https://www.dropbox.com/scl/fi/twwu92gsgufbflqaqesj1/5.ListeModifications_in_Plu_reglement_ecrit_after_enquete.pdf?rlkey=pb8rrri2oshs67rbehbnncu1y&dl=1)
 	+ Texte en bleu repérant les modifications depuis l'arrêt du PLU
 	+ toutes les modifications répondent à une remarque des personnes publiques associées
-	+ ont été relues avec CS et avec Messieurs TROGER BARDIN et CHASSAGNON
+	+ ont été relues avec Christian Speissmann et avec Messieurs TROGER BARDIN et CHASSAGNON
 	
 - Trois points techniques à finaliser (encore en orange dans la version transmise)
 	+ sur la définition des façades
