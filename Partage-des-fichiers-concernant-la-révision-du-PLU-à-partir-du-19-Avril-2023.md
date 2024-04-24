@@ -79,7 +79,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 	+ Passer la parcelle A580 actuellement en zone U en zone N
 		* selon la réserve de l'état
 	+ Reprendre le fonds de cadastre
-		* vérifier le dessin des trois parcelles A1999 1200 et A201
+		* vérifier le dessin des trois parcelles A199 A200 et A201
 		* Vérifier que toutes les mares sont bien représentées, 
 	+ Rajouter la protection du site classé des sources de la Rabette (ou en Annexe)
 
