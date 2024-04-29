@@ -8,7 +8,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 
 - Remarques des PPA à intégrer 
 	+ [propositions](https://www.dropbox.com/scl/fi/d4y19l9qzmrz8xi8n9n0y/2024-04-26-Rapport-de-pr-sentation-Synth-se-des-modifications-int-grer.docx?rlkey=o4yox01owd5jfsrqgx1mf3ftw&dl=1)
-	+ en orange selon le code usuel
+	
 - Liste des transformations effectuées dans tous les documents
 	+ qui sera  à intégrer à la fin de ce rapport de ce document
         - un fichier spécifique décrivant par document les modifications déjà effectuées et validées par Christian Speissmann et par l'équipe municipale sera fait d'ici fin de semaine, en particulier
