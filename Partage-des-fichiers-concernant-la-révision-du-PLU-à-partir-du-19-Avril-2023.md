@@ -45,15 +45,18 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 
 - modifs réalisées 
 	+ (en bleu)
-- carte de synthèse à modifier à la marge
+- demandes à G. QUERE
+	+ insérées en orange
+	+ En particulier, pour la carte de synthèse la modifier selon les demandes du PNR
+	+ Et pour la carte Natura 2000, ajouter un titre
 	
 - source des fichiers images (en PDF)
       
-[page 8 : 31_vue1.pdf](https://www.dropbox.com/scl/fi/5zg1n4a6wp5w1unobfejy/31_vue1.pdf?rlkey=7p7m3l4v6h36nn72bimtabxd4&dl=1)
-[page 8 : 31_vue2.pdf](https://www.dropbox.com/scl/fi/qr8j2sbxwlf9r7pbc7ia9/31_vue2.pdf?rlkey=15l7ii036c1s0yr3cqj9qryw0&dl=1)
-[page 9 : 31_vue33v2.pdf](https://www.dropbox.com/scl/fi/wzqdpt3bc0ei69h4kvi3p/31_vue33v2.pdf?rlkey=e7j10o8zeykzau9ovsdr5a8ar&dl=1)
-[page 11 : Schéma OAP abbaye.pdf](https://www.dropbox.com/scl/fi/viq51h1ipwxgqp37x06wk/Sch-ma-OAP-abbaye.pdf?rlkey=w7u01j5eoo1tflbljk6j3uj5w&dl=1)
-[page 20 : tvb_carte1.pdf](https://www.dropbox.com/scl/fi/tetg73vg3d2m1g44dr2s9/tvb_carte1.pdf?rlkey=24q18ee20osfutytdq5wncljh&dl=0)
+	+ [page 8 : 31_vue1.pdf](https://www.dropbox.com/scl/fi/5zg1n4a6wp5w1unobfejy/31_vue1.pdf?rlkey=7p7m3l4v6h36nn72bimtabxd4&dl=1)
+	+ [page 8 : 31_vue2.pdf](https://www.dropbox.com/scl/fi/qr8j2sbxwlf9r7pbc7ia9/31_vue2.pdf?rlkey=15l7ii036c1s0yr3cqj9qryw0&dl=1)
+	+ [page 9 : 31_vue33v2.pdf](https://www.dropbox.com/scl/fi/wzqdpt3bc0ei69h4kvi3p/31_vue33v2.pdf?rlkey=e7j10o8zeykzau9ovsdr5a8ar&dl=1)
+	+ [page 11 : Schéma OAP abbaye.pdf](https://www.dropbox.com/scl/fi/viq51h1ipwxgqp37x06wk/Sch-ma-OAP-abbaye.pdf?rlkey=w7u01j5eoo1tflbljk6j3uj5w&dl=1)
+	+ [page 20 : tvb_carte1.pdf](https://www.dropbox.com/scl/fi/tetg73vg3d2m1g44dr2s9/tvb_carte1.pdf?rlkey=24q18ee20osfutytdq5wncljh&dl=0)
 
 	
 ###### 4. [JUSTIFICATIONS - document modifié](https://www.dropbox.com/scl/fi/38qfvv1wxlc094kv7fi94/4.Justifications_after_enquete.pdf?rlkey=zhg5fbfa2z3egp6jtjqy7qzmw&dl=1)
