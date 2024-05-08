@@ -41,7 +41,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 	+ d'après les demandes du PNR
         + «Un axe pourrait être ajouté sur la préservation et la valorisation des espaces de franges paysagères entre village et forêt. Des éléments sont manquants sur la carte de synthèse, notamment : sablières (Maincourt et en face du cimetière), arbres remarquables (en particulier les vieux châtaigniers greffés, situés au nord du bourg) et mares (parcelle E58, située au sud de la commune).»
 	
-##### [3. OAP Document modifié - en PDF](https://www.dropbox.com/scl/fi/bgrde6s7k1si4pykmnd7u/3.OAP_definitif.pdf?rlkey=qs86cg28t93jtqayotso8oc63&dl=1)  (2 OPA sectorielle + OAP TVB) 
+##### [3. OAP Document modifié - en PDF](https://www.dropbox.com/scl/fi/tn22g60fls2y58td01qsz/3.OAP_definitif.pdf?rlkey=ni968xnsah9zhu2rioa857naj&dl=1)  (2 OPA sectorielle + OAP TVB) 
 
 - modifs réalisées 
 	+ (en bleu)
