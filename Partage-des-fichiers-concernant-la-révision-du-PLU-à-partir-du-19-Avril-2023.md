@@ -45,6 +45,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 
 - modifs réalisées 
 	+ (en bleu)
+        +  [Liste des modifications](https://www.dropbox.com/scl/fi/elecwbc5zenzhibath1eb/3.ListeModifications_in_Plu_OAP_after_enquete.pdf?rlkey=tqvk05umrn9wiscd51912v4fa&dl=1)
 - demandes à G. QUERE
 	+ insérées en orange
 	+ En particulier, pour la carte de synthèse la modifier selon les demandes du PNR
