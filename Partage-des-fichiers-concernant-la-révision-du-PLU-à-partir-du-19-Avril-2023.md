@@ -39,7 +39,7 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 	
 - Carte de synthèse à modifier à la marge
 	+ d'après les demandes du PNR
-        + «Un axe pourrait être ajouté sur la préservation et la valorisation des espaces de franges paysagères entre village et forêt. Des éléments sont manquants sur la carte de synthèse, notamment : sablières (Maincourt et en face du cimetière), arbres remarquables (en particulier les vieux châtaigniers greffés, situés au nord du bourg) et mares (parcelle E58, située au sud de la commune).»
+        + «Un axe pourrait être ajouté sur la préservation et la valorisation des espaces de franges paysagères entre village et forêt. Des éléments sont manquants sur la carte de synthèse, notamment : sablières (Paincourt et en face du cimetière), arbres remarquables (en particulier les vieux châtaigniers greffés, situés au nord du bourg) et mares (parcelle E58, située au sud de la commune).»
 	
 ##### [3. OAP Document modifié - en PDF](https://www.dropbox.com/scl/fi/tn22g60fls2y58td01qsz/3.OAP_definitif.pdf?rlkey=ni968xnsah9zhu2rioa857naj&dl=1)  (2 OPA sectorielle + OAP TVB) 
 
