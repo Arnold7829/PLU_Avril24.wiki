@@ -30,7 +30,9 @@ La plupart des fichiers ont été repris suite à l'enquête publique pour inté
 	+ a été fait assez précisement 
         + est sur le site Web de la Mairie, ainsi que tous les documents qui ont été présentés au public
 	
-###### 2. [PADD Version de l'arrêt du PLU](https://www.clairefontaine-en-yvelines.fr/_files/ugd/6efb1b_d25ac3254945405489e1a3ce1ac4cdeb.pdf)
+###### 2. [PADD Version retravaillée suite à l'enquête publique](https://www.dropbox.com/scl/fi/yut64a17iwj77duow2nhx/2.PADD_definitif.pdf?rlkey=zwbrun3uwcx7denqianq1c2le&dl=1)
+
+
 
 - Toutes les propositions de modifications/mise à jour ont été intégrées
 	- dans le [PDF joint](https://www.dropbox.com/scl/fi/dzjyf8i3gf7pxz3mbqrpm/PADD_inside_2024_02.pdf?rlkey=9cv0nv1adwnutdykck9y47ofh&dl=1)
