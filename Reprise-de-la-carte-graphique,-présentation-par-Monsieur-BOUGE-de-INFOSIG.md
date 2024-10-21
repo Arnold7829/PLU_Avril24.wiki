@@ -15,3 +15,8 @@
 ![Capture d’écran 2024-10-18 à 12 09 41](https://github.com/user-attachments/assets/7eeda19a-01df-477e-b00b-1043384ed47f)
 ![Capture d’écran 2024-10-18 à 12 10 29](https://github.com/user-attachments/assets/29bc368f-786c-415b-8c63-2e7ffa935c1b)
 ![Capture d’écran 2024-10-18 à 12 11 09](https://github.com/user-attachments/assets/a023171b-f709-415e-a152-1dece4111a6c)
+
+Commentaires postérieurs
+
+![Capture d’écran 2024-10-21 à 11 08 52](https://github.com/user-attachments/assets/b6615fc5-0ff0-4d71-9aa0-a0c451609594)
+
