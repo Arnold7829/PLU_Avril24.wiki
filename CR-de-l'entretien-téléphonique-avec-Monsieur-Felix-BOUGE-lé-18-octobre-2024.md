@@ -1,16 +1,4 @@
-<head>
-	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-<style>
-// resets
-s { text-decoration: none } 
-s{ color: rgb(255,180,75) } //strike-through
-em { font-style: normal; font-weight: normal }
-em { color: rgb(97,158,218)} //italic emphasis
-h1 {  
-color: rgb(97,158,218);  
-}  
-</style>
-</head>
+
 
 ##### A propos des Zones Humides
 
@@ -157,6 +145,9 @@ VUE d'ENSEMBLE :
 - *REMARQUE POSTERIEURE* sur le zonage : 
    - la parcelle A580 de l'OAP de la rue de ROCHEFORT (c'est à dire la parcelle de droite dans la copie d'écran ci-contre) doit repasser en zone N (demande de l'Etat et du Commissaire Enquêteur) 
 ![Capture d’écran 2024-10-21 à 11 20 43](https://github.com/user-attachments/assets/6632e575-d8d9-44da-9cf6-c1e15533a090)
+
+CAD celle qui est fléchée 
+![Capture d’écran 2024-10-21 à 11 20 43_mod](https://github.com/user-attachments/assets/c3e9e3b0-2c99-45f4-9baf-cbe8587b82f3)
 
 
 
