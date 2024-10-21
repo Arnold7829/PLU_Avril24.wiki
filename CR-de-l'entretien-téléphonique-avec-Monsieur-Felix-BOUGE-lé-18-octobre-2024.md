@@ -1,4 +1,4 @@
-[2024-10-18 02:11:34 PM] @Felix @bougé CR de la réunion zoom du 18 @octobre  2024 à 11H programmée à 10H30
+
 ##### A propos des Zones Humides
 
 - FB a Reçu carte du SAGE
@@ -106,10 +106,10 @@
 	- Première modif en séance avec ce rendu (voir si le trait gras de la trame peut être dégraissé)
 	![Capture d’écran 2024-10-18 à 12 10 29](https://github.com/user-attachments/assets/29bc368f-786c-415b-8c63-2e7ffa935c1b)
 
-**REMARQUE POSTERIEURE** sur la copie d'écran qui précède :
+	- **REMARQUE POSTERIEURE** sur la copie d'écran qui précède :
 
-La lisière à la droite de la croix noire semble avoir un double tracé
-	- cf. vignette ci-contre ![Capture d’écran 2024-10-21 à 11 08 52](https://github.com/user-attachments/assets/b6615fc5-0ff0-4d71-9aa0-a0c451609594)
+	- La lisière à la droite de la croix noire semble avoir un double tracé
+		- cf. vignette ci-contre ![Capture d’écran 2024-10-21 à 11 08 52](https://github.com/user-attachments/assets/b6615fc5-0ff0-4d71-9aa0-a0c451609594)
 
 	
 - Les lisières des EBC
@@ -144,3 +144,4 @@ VUE d'ENSEMBLE :
 
 
 Téléphone de Monsieur BOUGÉ : 04 50 45 54 60
+
