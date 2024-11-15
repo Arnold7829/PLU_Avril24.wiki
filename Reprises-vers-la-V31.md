@@ -44,15 +44,22 @@
 ![V6 - au Milieu du chemin de la grande Brèche, à l'Ouest 25](https://github.com/user-attachments/assets/a33da036-e3ce-4958-b151-24509e0dd0df)
 
 - Ouest du site Sud de Montjoie : caler le tracé de la lisière sur la zone NE. Cela concerne trois secteurs qui se suivent
+
 ![V6 : Ouest du site Sud de Montjoie 40](https://github.com/user-attachments/assets/57f6ab0b-e781-4467-b025-fae8d582cd3f)
+
 ![V6 : Ouest du site Sud de Montjoie 25b](https://github.com/user-attachments/assets/e9ce6510-97df-451f-9332-53f1a2b9a532)
+
 ![V6 : Ouest du site Sud de Montjoie 54](https://github.com/user-attachments/assets/3db28378-4a8f-4798-a400-2bf98ae51725)
 
 - En suivant plus au sud la frontière de la zone NE du site Sud de Montjoie
+
 ![V6 : Vers le sud du site Sud de Montjoie 05](https://github.com/user-attachments/assets/271b4ad4-51ab-49b1-bfb2-b567172e7999)
+
 ![Vers le sud du site Sud de Montjoie 21](https://github.com/user-attachments/assets/543de6fe-01c2-494a-97b9-100b11dc606a)
 
+![Dans la langue de boissite Sud de Montjoie  46](https://github.com/user-attachments/assets/37c926bd-725c-4825-a136-29b6b7ae7bf8)
 
+![Au sud de la langue de boissite Sud de Montjoie 03](https://github.com/user-attachments/assets/8701781f-05af-446f-bda4-c0cd0f04bec5)
 
 
 ##### Problème marginal de hachurage (code H)
