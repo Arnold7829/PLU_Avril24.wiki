@@ -12,8 +12,6 @@
 - Site de St Remy des Landes
 ![A - Ouest du Site de St Remy des Landes43](https://github.com/user-attachments/assets/b6c3d577-2351-4ab4-94a9-9a8a039535c0)
 
-- à L'ouest de la route de Paincourt, avant le tournant
-![M- ouest de la route de Paincourt, avant le tournant ](https://github.com/user-attachments/assets/205149fb-6da9-40c4-b5b9-d72055a7f01e)
 
 - Site de St Remy des Landes (sud) 
 ![A - Sud du Site de St Remy des Landes 01](https://github.com/user-attachments/assets/59b422c6-72ce-4908-a384-4abf5a3d01d8)
