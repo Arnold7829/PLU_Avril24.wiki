@@ -1,10 +1,20 @@
-##### Augmentation de l'EBC
+##### Rajouter l'EBC (code R)
 
 - Au dessus patte d'oie Grande brèche Frémillons
-![E - Nord patte d'oie Grande Brèche Frémillons 50](https://github.com/user-attachments/assets/1729e37f-5dbf-48cb-9dd2-aa08010794ec)
+![R - Nord patte d'oie Grande Brèche Frémillons 50](https://github.com/user-attachments/assets/1729e37f-5dbf-48cb-9dd2-aa08010794ec)
 
 - Au dessus du chemin du petit hameau
-![E - Nord chemin petit hammeau 54](https://github.com/user-attachments/assets/fa193d9e-fa5e-4f94-868c-95abb06bf52f)
+![R - Nord chemin petit hammeau 54](https://github.com/user-attachments/assets/fa193d9e-fa5e-4f94-868c-95abb06bf52f)
+
+
+##### Enlever l'EBC (code E)
+
+##### Modifier à la marge le tracé de la lisière (code M)
+
+##### Problème marginal de hachurage (code H)
+
+
+
 
 - Au Sud de la poussarderie
 ![E- Sud de la poussarderie 59](https://github.com/user-attachments/assets/aafae848-e44a-486b-8855-9edbe2b3e512)
