@@ -21,6 +21,11 @@
 - Est du site Sud de Montjoie
 ![A - Est du site Sud de Montjoie 40](https://github.com/user-attachments/assets/81e06f7c-670e-434c-9a71-5f4a69cca4dc)
 
+- Est du site sud de Montjoie, sur la langue de bois
+
+![A - Est du site Sud de Montjoie, sur la langue de bois 56](https://github.com/user-attachments/assets/a8788eeb-3471-46d7-a5b5-a330a616df90)
+
+
 ##### Enlever l'EBC (code E)
 
 - Au dessus patte d'oie Grande brèche Frémillons
@@ -31,6 +36,13 @@
 
 - Au Sud de la poussarderie
 ![E- Sud de la poussarderie 59](https://github.com/user-attachments/assets/aafae848-e44a-486b-8855-9edbe2b3e512)
+
+- A l'Ouest de la Voisine, au milieu du domaine : EBC dans la lisière, et juste une pointe au delà de la lisière
+
+![E - A l'Ouest de la Voisine, au milieu du domaine  38](https://github.com/user-attachments/assets/eddccb40-d809-4d36-9acf-ab4273daba1c)
+
+
+
 
 ##### Modifier à la marge le tracé de la lisière (code V6)
 
@@ -57,9 +69,20 @@
 
 ![Vers le sud du site Sud de Montjoie 21](https://github.com/user-attachments/assets/543de6fe-01c2-494a-97b9-100b11dc606a)
 
-![Dans la langue de boissite Sud de Montjoie  46](https://github.com/user-attachments/assets/37c926bd-725c-4825-a136-29b6b7ae7bf8)
+![Dans la langue de bois site Sud de Montjoie  46](https://github.com/user-attachments/assets/37c926bd-725c-4825-a136-29b6b7ae7bf8)
 
-![Au sud de la langue de boissite Sud de Montjoie 03](https://github.com/user-attachments/assets/8701781f-05af-446f-bda4-c0cd0f04bec5)
+![Au sud de la langue de bois site Sud de Montjoie 03](https://github.com/user-attachments/assets/8701781f-05af-446f-bda4-c0cd0f04bec5)
+
+- Au Nord est du site de la voisine : caler la lisière rouge sur la zone NE (pour la lisière noire, il y aura une modification à la marge du hachure). Ainsi la lisière noire sera entièrement en zone NE
+
+![V6 - Au Nord est du site de la voisine 31](https://github.com/user-attachments/assets/96ec7877-cdf5-40f3-85cd-fd73ab00859e)
+
+Remarque : Pas de changement de la lisière au Nord des bâtiments de ferme, au Nord est du site de la voisine
+
+![I -  Au Nord est du site de la voisine, au Nord des bâtiments de ferme 59](https://github.com/user-attachments/assets/316005d6-410a-4edc-a0b1-b6fc6c549812)
+
+- Un petit peu plus bas, toujours au Nord est du site de la Voisine : que la lisière contourne le triangle
+![V6 - Un petit peu plus bas, toujours au Nord est du site de la Voisine 23](https://github.com/user-attachments/assets/92b0facf-72bf-47a9-a48b-0cbeed7d9d0e)
 
 
 ##### Problème marginal de hachurage (code H)
@@ -73,3 +96,7 @@
 
 - Ouest du site Nord de Montjoie : Le hachurage noir ne devrait être que sur la partie zone NE, et rouge sur la partie N pur (c'est peut-être difficile à réaliser)
 ![H - Ouest du site Nord de Montjoie 31](https://github.com/user-attachments/assets/f0592f0a-4c95-46c1-b836-a59ee662a478)
+
+- Au Nord est du site de la voisine :  modifier à la marge le hachure noir, qui doit passer rouge en dehors de la zone NE. Ainsi la lisière noire sera entièrement en zone NE
+
+![V6 - Au Nord est du site de la voisine 31](https://github.com/user-attachments/assets/96ec7877-cdf5-40f3-85cd-fd73ab00859e)
