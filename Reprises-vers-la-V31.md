@@ -41,7 +41,13 @@
 
 ![E - A l'Ouest de la Voisine, au milieu du domaine  38](https://github.com/user-attachments/assets/eddccb40-d809-4d36-9acf-ab4273daba1c)
 
+- Ferme du Mesnil : un bout d'EBC minuscule à enlever à gauche du chemin
 
+![E - Ferme du Mesnil  09](https://github.com/user-attachments/assets/8c37d62c-5e4c-4e83-b57f-2f37642802ce)
+
+- Au nord-est de la Voisine, sous la semelle  hachurée rouge : Faire coïncider la lisière avec la zone NE,
+
+![E - Au nord-est de la Voisine, sous la semelle  hachurée rouge 37](https://github.com/user-attachments/assets/9b772075-a20f-4d10-8490-9fb961f43f6a)
 
 
 ##### Modifier à la marge le tracé de la lisière (code V6)
@@ -83,6 +89,27 @@ Remarque : Pas de changement de la lisière au Nord des bâtiments de ferme, au 
 
 - Un petit peu plus bas, toujours au Nord est du site de la Voisine : que la lisière contourne le triangle
 ![V6 - Un petit peu plus bas, toujours au Nord est du site de la Voisine 23](https://github.com/user-attachments/assets/92b0facf-72bf-47a9-a48b-0cbeed7d9d0e)
+
+- Etang au sud du domaine de la Voisine : Faire coïncider la lisière avec le bord de l'Etang tel que représenté dans le cadastre
+
+![V6 - Etang au sud du domaine de la Voisine 54](https://github.com/user-attachments/assets/c25edcbd-0048-4f2e-9afe-17c9f2bd8326)
+
+- Au sud de la voisine : Faire coïncider la lisière avec la zone NE, hormis pour le triangle noir rentrant
+
+![V6 - Au sud de la voisine  45](https://github.com/user-attachments/assets/95aafcdd-9ed3-4061-bcae-d65b981ded9c)
+
+- A l'est de la Voisine, dans la partie suc : Faire coïncider la lisière avec la zone NE,
+
+![V6 - A l'est de la Voisine, dans la partie suc 59](https://github.com/user-attachments/assets/a2157e26-3b57-42a0-8509-2a8b805876ad)
+
+
+- A l'est de la Voisine, dans la partie hachurée rouge : Faire coïncider la lisière avec la zone NE,
+
+![V6 - A l'est de la Voisine, dans la partie hachurée rouge 16](https://github.com/user-attachments/assets/3b4403ab-5307-46b0-9b9f-62b324dddea9)
+
+- Détail au Nord nord est de la voisine : Faire coïncider la lisière avec la zone NE,
+
+![V6 - Détail au Nord nord est de la voisine 37](https://github.com/user-attachments/assets/6b59122c-b5b8-4b74-9f83-fb0362462b63)
 
 
 ##### Problème marginal de hachurage (code H)
