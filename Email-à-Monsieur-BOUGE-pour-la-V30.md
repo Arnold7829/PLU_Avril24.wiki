@@ -237,6 +237,7 @@ H2 | au milieu de la route de Paincourt, au tournant, à l’est
 H3 | Ouest du site Nord de Montjoie  sur la partie N pur 
 H4| Au Nord est du site de la voisine, au-dessus du suc de la ferme
 
+<!--
 
 ##### A Voir avec Monsieur QUERE, une modification marginale de la zone NE à la Voisine
  
@@ -254,6 +255,7 @@ Tâche | Emplacement
 --- | ---
 NE | à l'est du domaine de la Voisine
 
+-->
 
 ### Annexe R, rajouter de l'EBC
 
