@@ -5,6 +5,7 @@
     }
 </style>
 
+
 <!-- - Site de St Remy des Landes
 <div style="width:50%">
 ![A - Ouest du Site de St Remy des Landes43 | 800x](https://github.com/user-attachments/assets/b6c3d577-2351-4ab4-94a9-9a8a039535c0)
@@ -14,6 +15,7 @@
 ![A - Ouest du Site de St Remy des Landes43 | 800x](https://github.com/user-attachments/assets/b6c3d577-2351-4ab4-94a9-9a8a039535c0)
 
 
+<img width="284" alt="R6" src="https://github.com/user-attachments/assets/58dcbb8c-3c63-4692-94f6-dff42fe7475c">
 
 
 
@@ -123,7 +125,7 @@ route de Saint-Arnoult.
 ##### Questions annexes
 
 - où en est la correction dfu plan de parc (tel à la dame de l'urbanisme)
--
+
 
 
 ### Projet de Email  -->
@@ -145,12 +147,12 @@ Ces demandes sont répertoriées selon les codes suivants :
 
 avec des copies d'écran à l'appui. Certaines copies d'écran sont juste informatives, en complément, pour compléter la motivation de la demande.
 
-
+<!-- 
 et enfin, une dernière demande qu'il faudra faire valider par Monsieur QUERE
 
 - Une modification marginale du tracé de la zone NE, à surface constante) dans le demaine de la Voisine (code NE) 
 
-
+-->
 
 
 
@@ -423,7 +425,7 @@ H3 Ouest du site Nord de Montjoie : Le hachurage noir ne devrait être que sur l
 --- | ---
 ![V6 - Au Nord est du site de la voisine 31](https://github.com/user-attachments/assets/96ec7877-cdf5-40f3-85cd-fd73ab00859e) | ![H4](https://github.com/user-attachments/assets/9bf4a9f2-4273-447c-be6a-8cd4e91eb4fc)
 
-
+<!-- 
 ##### A Voir avec Monsieur QUERE, une modification marginale de la zone NE à la Voisine
 
 -  à l'est du site de la Voisine , au niveau du SUC : la partie de la parcelle en forme de triangle, en zone NE, et en zone humide, à l'intérieur du massif forestier devrait revenir en zone N strict. 
@@ -435,3 +437,5 @@ H3 Ouest du site Nord de Montjoie : Le hachurage noir ne devrait être que sur l
 - En dessous de cette partie de la parcelle, partie qui est en triangle, à l'interieur de la lisière, remettre la zone NE dans la 
 
 ![NE En dessous de cette partie de la parcelle, partie qui est en triangle, à l'interieur de la lisière 12](https://github.com/user-attachments/assets/4bcaed1f-5af3-4131-9e07-c2b554090e0f)
+
+-->
