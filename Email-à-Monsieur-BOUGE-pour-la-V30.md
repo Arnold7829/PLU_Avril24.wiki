@@ -134,7 +134,9 @@ route de Saint-Arnoult.
 
 Cher Monsieur, 
 
-Merci pour l'envoi de la V30 et de la V5 des lisières, 
+Merci pour l'envoi de la [V30 du Règlement  graphique](https://www.dropbox.com/scl/fi/1u8zpc9q1xg0ox4xegf1k/Reglement_graphique_PLU_CLAIREFONTAINE_V30.pdf?rlkey=u8q1s7uolwzbu8obgzc9ha0en&dl=1) et de la [V5 des lisières](https://www.dropbox.com/scl/fi/mic3tubdil5w4wkf85u8g/231120-Lisi-res-bois-es-v5.pdf?rlkey=9m9jersj89z566tx9wx3fs6qz&dl=1), 
+
+
 
 Nous avons quelques demandes de calage pour la bonne cohérence de l'EBC et de la lisière, de la lisière et de la zone urbaine (et de la zone NE), ainsi que quelques problèmes marginaux de représentation de la lisière par un hachurage. 
 
