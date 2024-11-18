@@ -173,6 +173,7 @@ R2 | Sud du Site de St Remy des Landes
 R3 | Morceau de Parcelle à l'Est du Chemin des Sables
 R4 | Ouest du site Nord de Montjoie
 R5 | Est du site Sud de Montjoie, la langue de bois
+R6 | à l'est du domaine de la Voisine dans un triangle en zone NE et dans le massif forestier
 
 
 <!-- R6 | Est du site sud de Montjoie, sous la langue de bois 
